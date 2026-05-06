@@ -32,7 +32,7 @@ The user will provide: $ARGUMENTS
 
 This could be a roadmap step ("step 3"), a GitHub issue number ("#12"), a feature description ("implement the search endpoint"), or a bug report.
 
-**If the user references a GitHub issue number:** Pull the issue context via `gh issue view` to get the description, user stories, acceptance criteria, and roadmap reference. Cross-reference with the doc tagged `roadmap` in the manifest if linked. If there are discrepancies between the issue and the roadmap, flag them before proceeding. If `gh` is not installed, ask the developer to provide the context manually.
+**If the user references a GitHub issue number:** Pull the issue context via `gh issue view` to get the description, acceptance criteria, and roadmap reference. Cross-reference with the doc tagged `roadmap` in the manifest if linked. If there are discrepancies between the issue and the roadmap, flag them before proceeding. If `gh` is not installed, ask the developer to provide the context manually.
 
 **If the user references a roadmap step:** Find the doc tagged `roadmap` in the manifest and read the relevant step.
 

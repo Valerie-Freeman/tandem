@@ -22,7 +22,7 @@ You are helping a developer convert their roadmap steps into GitHub issues. Each
 
 ### Step 1: Read the Roadmap
 
-Find the roadmap via the manifest (tagged `roadmap`). Parse each step: title, description, user stories (if any).
+Find the roadmap via the manifest (tagged `roadmap`). Parse each step: title, description, acceptance criteria (if any).
 
 ### Step 2: Preview Issues
 
@@ -46,19 +46,16 @@ For each roadmap step, create a GitHub issue using `gh issue create`. Use the is
 ## Description
 [What this step implements, pulled from the roadmap step description]
 
-## User Stories (if applicable)
-[Pulled from the roadmap step, if user stories were included]
-- As a [user type], I want to [action] so that [outcome].
-
 ## Roadmap Reference
 Step [N] in `[roadmap path from tandem.json]`
 
 ## Acceptance Criteria
-- [ ] [Key deliverable or behavior that signals this step is done]
-- [ ] [Another criteria if applicable]
+[Pulled from the roadmap step. Use Given/When/Then format where applicable.]
+- [ ] **Given** [precondition], **When** [action], **Then** [expected outcome].
+- [ ] **Given** [precondition], **When** [action], **Then** [expected outcome].
 ```
 
-Derive acceptance criteria from the roadmap step's description and user stories. Keep them concrete and verifiable.
+Pull acceptance criteria directly from the roadmap step. If the roadmap step doesn't have explicit criteria, derive concrete, verifiable criteria from its description.
 
 ### Step 4: Update Roadmap with Issue Links
 

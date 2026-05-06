@@ -30,7 +30,13 @@ Decompose the project into ordered implementation steps. Each step should be:
 - **Completable in one session:** Roughly 1-4 hours of work per step.
 - **Focused:** Each step has a clear deliverable.
 
-Include user stories where applicable. Not every step has them: infrastructure setup, configuration, and refactoring steps often don't map to a user-facing outcome. But for steps that deliver user-visible functionality, user stories ground the work.
+Include acceptance criteria for each step where applicable, following the **Given/When/Then** format:
+
+- **Given** [a starting context or precondition]
+- **When** [an action occurs]
+- **Then** [the expected outcome]
+
+Each step should have one or more acceptance criteria that define what "done" looks like. Not every step needs them: pure infrastructure setup or refactoring may not map cleanly to behavioral criteria. But anything that delivers a user-facing or testable outcome should have at least one. These criteria ground the work in concrete, verifiable behavior and feed directly into `/create-issues` if the developer converts steps to GitHub issues later.
 
 ### Step 3: Write the Roadmap
 
@@ -50,8 +56,9 @@ Generated from: [PRD path from tandem.json]
   [Brief description of what this step covers and what the deliverable is]
   [Reference to architecture component if applicable]
 
-  **User Stories** (where applicable):
-  - As a [user type], I want to [action] so that [outcome].
+  **Acceptance Criteria** (where applicable):
+  - **Given** [precondition], **When** [action], **Then** [expected outcome].
+  - **Given** [precondition], **When** [action], **Then** [expected outcome].
 
 - [ ] **Step 2: [Title]**
   [Brief description]
@@ -67,7 +74,7 @@ Update `tandem.json`:
 {
   "path": "dev-docs/ROADMAP.md",
   "scope": "general",
-  "purpose": "Ordered implementation steps with checkboxes and user stories",
+  "purpose": "Ordered implementation steps with checkboxes and acceptance criteria",
   "tags": ["roadmap", "planning"]
 }
 ```
